@@ -2,9 +2,6 @@
 
 ## Phạm vi và thay đổi
 
-Commit nền: `d4e373e`, branch nền `feature/deploy-voicescope`.
-Branch nộp dự kiến: `feature/data-pipeline-submission`; chỉ được coi là đã submit
-sau khi Git push thành công và có commit/link trong báo cáo phiên làm việc.
 
 Mới: `voicescope/collect.py`, `voicescope/import_asvspoof.py`, dependency microphone
 tùy chọn, hai template metadata, tests collection/import/reject và hướng dẫn đối
