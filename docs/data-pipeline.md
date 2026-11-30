@@ -128,7 +128,7 @@ và audit trước sinh biến thể. Seed và toàn bộ config lưu trong repo
 parent, nhãn và split. Nghe mẫu, xem report và rà reject trước giai đoạn train.
 Giai đoạn này không có checkpoint, accuracy/F1/EER hoặc kết luận phát hiện thật.
 
-## 5. Cách người chấm kiểm tra mà không có corpus riêng
+## 5. Cách kiểm tra mà không có corpus riêng
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
