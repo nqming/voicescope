@@ -1,12 +1,4 @@
-# Bằng chứng bản nộp mã dữ liệu
 
-## Phạm vi và thay đổi
-
-
-Mới: `voicescope/collect.py`, `voicescope/import_asvspoof.py`, dependency microphone
-tùy chọn, hai template metadata, tests collection/import/reject và hướng dẫn đối
-chiếu pipeline. README đã có mục nổi bật liệt kê file cập nhật và chức năng cụ thể.
-Giữ nguyên mã web/model/train hiện có; không huấn luyện hoặc cấu hình checkpoint.
 
 ## Kiểm thử thực tế
 
