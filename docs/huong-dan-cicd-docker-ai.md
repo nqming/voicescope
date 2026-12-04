@@ -8,7 +8,7 @@ Trạng thái: CI/build/push Docker Hub và CD Render đã tự động hóa và
 
 [[ROADMAP]]
 
-Mỗi bước có mục đích, file liên quan, thao tác, kết quả mong đợi và bằng chứng đã thực hiện. Lệnh dùng PowerShell; khi không ghi khác, chạy từ thư mục gốc checkout sạch của dự án. Các lệnh hướng dẫn không có nghĩa vừa được chạy lại trong lần biên soạn tài liệu này.
+Mỗi bước có mục đích, file liên quan, thao tác, kết quả mong đợi và bằng chứng đã thực hiện. Lệnh dùng PowerShell; khi không ghi khác, chạy từ thư mục gốc checkout sạch của dự án. 
 
 ## 1. Chuẩn bị dự án AI
 
