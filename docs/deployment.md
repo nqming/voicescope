@@ -1,15 +1,5 @@
 # Deploy VoiceScope: frontend và API cùng một URL
 
-## Trạng thái hiện tại
-
-Đã có ASVspoof 2019 LA và Vietnam-Celeb cục bộ. Đã có mã frontend/backend và các
-CLI nghiên cứu. Chưa có detector checkpoint, PyTorch hoặc repository DINOv3 local.
-
-Repository đã có remote `https://github.com/nqming/voicescope.git` và commit nền
-`d4e373e`. Người dùng xác nhận đã deploy và mở web trên Render; URL chưa được cung
-cấp/lưu ở đây để kiểm tra độc lập. App vẫn hiển thị thiếu checkpoint đúng trạng thái.
-Các ghi chú chưa có Git/hosting trong báo cáo cũ là trạng thái lúc chuẩn bị ban đầu.
-Máy này chưa có Docker CLI/engine, nên Dockerfile/Compose chưa được build/run thực tế.
 
 ## Phương án và tài nguyên
 
