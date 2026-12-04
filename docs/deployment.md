@@ -4,7 +4,6 @@
 
 Đã có ASVspoof 2019 LA và Vietnam-Celeb cục bộ. Đã có mã frontend/backend và các
 CLI nghiên cứu. Chưa có detector checkpoint, PyTorch hoặc repository DINOv3 local.
-Dataset không được đóng gói vào web service và không cần để mở UI/health.
 
 Repository đã có remote `https://github.com/nqming/voicescope.git` và commit nền
 `d4e373e`. Người dùng xác nhận đã deploy và mở web trên Render; URL chưa được cung
