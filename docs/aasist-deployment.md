@@ -18,4 +18,3 @@ Production verification 2026-10-30:
 
 Browser readiness fix: the installed browser client blocked /health subrequests with ERR_BLOCKED_BY_CLIENT. Application now uses /api/status (same response, no-store); /health remains for Render and CLI. Commit 027fded deploys this fix.
 
-Final Render version 027fded: Live. Browser visibly shows Sẵn sàng phân tích and AASIST-L đã nạp. Sẵn sàng phân tích âm thanh.
