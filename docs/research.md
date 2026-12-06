@@ -4,7 +4,6 @@ Hai ảnh gốc được mở để đối chiếu trực tiếp. `pipeline.png`
 TTS/VC, metadata, mono 16 kHz WAV/PCM, mức âm, VAD, biến thể thiết bị/kênh và QC/split.
 V1 cụ thể hóa split trước sinh/chọn biến thể theo yêu cầu chống leakage.
 `design.png` có sidebar xanh đậm, đầu vào/dạng sóng bên trái, kết quả bên phải.
-UI giữ bố cục, không chép số điểm hoặc đoạn đáng ngờ minh họa.
 
 ## Tài liệu thứ nhất
 
