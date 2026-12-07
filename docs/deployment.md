@@ -1,7 +1,7 @@
 # Deploy VoiceScope: frontend và API cùng một URL
 
 
-## Phương án và tài nguyên
+## Phương án và tài nguyên.
 
 Giữ FastAPI phục vụ `web/` tại `/`, `/static` và API `/health`, `/ready`, `/inference`.
 JavaScript dùng URL tương đối nên dùng được ngay trên domain mới, không hard-code localhost.
