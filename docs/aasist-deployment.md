@@ -6,7 +6,7 @@ SHA256: 814331d088032bb4c3fa61cc014789eadeed464209dd094ab3a2dd6ffbdce27a
 85,306 parameters. Training corpus: ASVspoof 2019 LA. Vietnamese accuracy has not been evaluated.
 Docker downloads pinned checkpoint at build and checks hash; CPU PyTorch 2.7.1.
 VOICESCOPE_MODEL=aasist-l selects this service; VOICESCOPE_AASIST_WEIGHTS overrides checkpoint path.
-Preprocessing: existing decoder, mono 16 kHz, contiguous 64600-sample windows, repeat padding matching official evaluation. Class 0 spoof, 1 bonafide. Duration-weighted mean of softmax spoof scores, fixed threshold 0.5. Scores are uncalibrated.
+Preprocessing: existing decoder, mono 16 kHz, contiguous 64600-sample windows, repeat padding matching official evaluation. Class 0 spoof, 1 bonafide. Duration-weighted mean of softmax spoof scores, fixed threshold 0.5. Scores are uncalibrated
 
 Production verification :
 - Render deployed 04857f7; /health model_ready true; /ready HTTP 200.
